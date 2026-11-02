@@ -1577,10 +1577,17 @@ html:not(.js) .lecteur-lancer {
 
 @media (min-width: 960px) {
   .bandeau-contact {
+    padding: 36px 44px;
+  }
+}
+
+/* Texte et boutons côte à côte seulement à pleine largeur (--largeur) :
+   en dessous, les trois boutons serreraient trop le texte. */
+@media (min-width: 1180px) {
+  .bandeau-contact {
     flex-direction: row;
     align-items: center;
     justify-content: space-between;
-    padding: 36px 44px;
   }
 }
 
