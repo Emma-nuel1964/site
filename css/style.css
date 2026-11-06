@@ -479,6 +479,9 @@ h4 {
   border-bottom: 1px solid var(--bordure-douce);
   -webkit-backdrop-filter: blur(12px);
   backdrop-filter: blur(12px);
+  margin: 20px 30px;
+  border-radius:150px ;
+  
 }
 
 .entete-barre {
