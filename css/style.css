@@ -430,6 +430,93 @@ h4 {
 .logos-stores {
   display: inline-flex;
   align-items: center;
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
   gap: 8px;
   padding-right: 12px;
   border-right: 1px solid rgba(255, 255, 255, 0.4);
@@ -479,8 +566,9 @@ h4 {
   border-bottom: 1px solid var(--bordure-douce);
   -webkit-backdrop-filter: blur(12px);
   backdrop-filter: blur(12px);
-  margin: 20px 30px;
+  margin: 10px 30px;
   border-radius:150px ;
+  border-bottom: 1PX solid rgba(11, 45, 69, 0.78);
   
 }
 
@@ -490,6 +578,7 @@ h4 {
   align-items: center;
   justify-content: space-between;
   min-height: var(--hauteur-entete);
+  
 }
 
 .marque {
@@ -654,6 +743,7 @@ html:not(.js) .nav {
   position: relative;
   padding: 40px 0 64px;
   overflow: hidden;
+  background: linear-gradient(to RIGHT , #e8ecec,#FFFFFF);
 }
 
 .heros-grille {
@@ -1991,7 +2081,7 @@ html:not(.js) .lecteur-lancer {
 
 .champ textarea {
   min-height: 150px;
-  resize: vertical;
+  resize: none;
 }
 
 .champ input:focus,
